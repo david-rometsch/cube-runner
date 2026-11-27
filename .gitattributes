@@ -1,0 +1,4 @@
+# GitHub-Sprachstatistik: Unity-Pakete/Asset-Packs und Template-Dateien nicht mitzählen
+Assets/TextMesh[[:space:]]Pro/** linguist-vendored
+Assets/Free[[:space:]]Low[[:space:]]Poly[[:space:]]Desert[[:space:]]Pack/** linguist-vendored
+Assets/TutorialInfo/** linguist-vendored
